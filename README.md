@@ -1,4 +1,4 @@
-# CampusVoice — Student Feedback Management Platform
+# CanaryOps — Student Feedback Management Platform
 
 CampusVoice is a university student feedback management and academic analytics frontend built with **Vite**, **Vanilla JavaScript (ES6+)**, **HTML5**, **CSS3**, **Chart.js**, and **Lucide** icons.
 
