@@ -13,3 +13,4 @@ dist/
 npm-debug.log*
 .DS_Store
 .vite/
+.aws-sam/
