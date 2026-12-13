@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: CampusVoice CI/CD Pipeline (GitHub -> CodePipeline -> CodeBuild -> SAM/CloudFormation -> CodeDeploy Canary)
+Description: canaryOps CI/CD Pipeline (GitHub -> CodePipeline -> CodeBuild -> SAM/CloudFormation -> CodeDeploy Canary)
 
 Parameters:
   GitHubRepo:
@@ -314,7 +314,7 @@ Resources:
     Type: AWS::CodeBuild::Project
     Properties:
       Name: !Sub "${AWS::StackName}-build"
-      Description: Test, validate, build, and deploy CampusVoice SAM application
+      Description: Test, validate, build, and deploy canaryOps SAM application
       ServiceRole: !GetAtt CodeBuildServiceRole.Arn
       Artifacts:
         Type: CODEPIPELINE

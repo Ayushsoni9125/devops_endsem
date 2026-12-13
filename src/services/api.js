@@ -8,7 +8,7 @@ const rawBaseUrl = import.meta.env.VITE_API_BASE_URL;
 const rawAppName = import.meta.env.VITE_APP_NAME;
 
 export const ENV_CONFIG = {
-  appName: rawAppName || 'CampusVoice',
+  appName: rawAppName || 'canaryOps',
   useMockData: rawUseMock === undefined ? true : String(rawUseMock).toLowerCase() === 'true',
   apiBaseUrl: (rawBaseUrl || 'http://localhost:3000/api').replace(/\/+$/, ''),
 };

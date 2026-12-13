@@ -1,8 +1,8 @@
-# CampusVoice — AWS Cost Estimate (`ap-south-1`)
+# canaryOps — AWS Cost Estimate (`ap-south-1`)
 
-This document estimates monthly operating costs for **CampusVoice** in **Asia Pacific (Mumbai) `ap-south-1`** for an academic / low-traffic workload.
+This document estimates monthly operating costs for **canaryOps** in **Asia Pacific (Mumbai) `ap-south-1`** for an academic / low-traffic workload.
 
-> **Disclaimer:** AWS Free Tier benefits apply within account eligibility limits. CampusVoice is **not** guaranteed to be 100% free if usage exceeds Free Tier thresholds or after the 12-month Free Tier period expires.
+> **Disclaimer:** AWS Free Tier benefits apply within account eligibility limits. canaryOps is **not** guaranteed to be 100% free if usage exceeds Free Tier thresholds or after the 12-month Free Tier period expires.
 
 ---
 

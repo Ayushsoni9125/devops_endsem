@@ -34,7 +34,7 @@ export function renderSidebar({ activeRoute, onNavigate, isOpen, onClose }) {
         <a href="#overview" class="brand-mark" data-nav-link="overview">
           <span class="brand-icon" aria-hidden="true">${iconHtml('graduationCap', { size: 17 })}</span>
           <span>
-            CampusVoice
+            canaryOps
             <span class="brand-sub">Academic Feedback</span>
           </span>
         </a>

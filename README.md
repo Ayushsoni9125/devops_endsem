@@ -1,10 +1,10 @@
-# CampusVoice — Student Feedback Management Platform (UC06)
+# canaryOps — Student Feedback Management Platform (UC06)
 
-CampusVoice is a full-stack serverless university student feedback management platform built for **UC06 — Serverless REST API with Canary Releases**.
+canaryOps is a full-stack serverless university student feedback management platform built for **UC06 — Serverless REST API with Canary Releases**.
 
 ## 1. Project Overview & Problem Statement
 
-Universities need a reliable, low-cost way for students to submit course and instructor feedback while giving academic administrators real-time analytics and moderation tools. CampusVoice solves this with a lightweight **Vite + Vanilla ES6+** frontend backed by a **serverless AWS REST API** (API Gateway, Lambda, DynamoDB) with **automated CI/CD** (GitHub → CodePipeline → CodeBuild → SAM/CloudFormation) and **canary releases** (`LambdaCanary10Percent5Minutes` + CloudWatch rollback).
+Universities need a reliable, low-cost way for students to submit course and instructor feedback while giving academic administrators real-time analytics and moderation tools. canaryOps solves this with a lightweight **Vite + Vanilla ES6+** frontend backed by a **serverless AWS REST API** (API Gateway, Lambda, DynamoDB) with **automated CI/CD** (GitHub → CodePipeline → CodeBuild → SAM/CloudFormation) and **canary releases** (`LambdaCanary10Percent5Minutes` + CloudWatch rollback).
 
 ---
 
@@ -53,7 +53,7 @@ canaryOps/
 │   ├── buildspec.yml       # CodeBuild install, test, validate, build, deploy
 │   └── pipeline.yaml       # CodePipeline, CodeBuild, S3 artifacts, IAM roles
 ├── postman/
-│   └── CampusVoice_API.postman_collection.json
+│   └── canaryOps_API.postman_collection.json
 ├── public/
 │   └── favicon.svg
 ├── src/                    # Vite frontend (components, pages, services, styles, utils, data)
@@ -87,7 +87,7 @@ canaryOps/
 Copy `.env.example` to `.env`:
 
 ```ini
-VITE_APP_NAME=CampusVoice
+VITE_APP_NAME=canaryOps
 VITE_USE_MOCK_DATA=false
 VITE_API_BASE_URL=https://fdx2id9mh4.execute-api.ap-south-1.amazonaws.com/api
 ```
@@ -160,7 +160,7 @@ aws cloudwatch describe-alarms --alarm-names canaryops-dev-FeedbackCanaryErrors 
 
 ## 8. Postman Collection
 
-Import [postman/CampusVoice_API.postman_collection.json](postman/CampusVoice_API.postman_collection.json) into Postman. The `baseUrl` variable defaults to `https://fdx2id9mh4.execute-api.ap-south-1.amazonaws.com/api`, and `POST` requests automatically store created IDs for subsequent `GET`/`PATCH`/`DELETE` requests.
+Import [postman/canaryOps_API.postman_collection.json](postman/canaryOps_API.postman_collection.json) into Postman. The `baseUrl` variable defaults to `https://fdx2id9mh4.execute-api.ap-south-1.amazonaws.com/api`, and `POST` requests automatically store created IDs for subsequent `GET`/`PATCH`/`DELETE` requests.
 
 ---
 

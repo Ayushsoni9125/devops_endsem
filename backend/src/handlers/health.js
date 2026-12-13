@@ -7,7 +7,7 @@ export const handler = async () => {
     },
     body: JSON.stringify({
       status: "OK",
-      message: "CampusVoice API running",
+      message: "canaryOps API running",
       timestamp: new Date().toISOString()
     })
   };

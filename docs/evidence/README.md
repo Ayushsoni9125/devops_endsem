@@ -1,6 +1,6 @@
-# CampusVoice (UC06) — Evaluation Evidence Checklist
+# canaryOps (UC06) — Evaluation Evidence Checklist
 
-This folder tracks verification evidence for **CampusVoice — Serverless REST API with Canary Releases**.
+This folder tracks verification evidence for **canaryOps — Serverless REST API with Canary Releases**.
 
 | # | Evidence Item | Status | Verification Source / Console Location |
 | :- | :--- | :--- | :--- |
@@ -16,7 +16,7 @@ This folder tracks verification evidence for **CampusVoice — Serverless REST A
 | 10 | **CodeBuild Successful Build** | Verified | Build `canaryops-pipeline-build:a0cab457-c313-43e3-ad2c-47ab96c7120c` (`BUILD_GENERAL1_MEDIUM`) → `SUCCEEDED` |
 | 11 | **CloudWatch Alarm** | Verified | `canaryops-dev-FeedbackCanaryErrors` (`OK`) + `canaryops-dev-Api5xxErrors` (`OK`) |
 | 12 | **CloudWatch Logs** | Verified | 6 `/aws/lambda/canaryops-dev-*` log groups with 14-day retention |
-| 13 | **Postman API Tests** | Verified | [postman/CampusVoice_API.postman_collection.json](../../postman/CampusVoice_API.postman_collection.json) (import & run in Postman) |
+| 13 | **Postman API Tests** | Verified | [postman/canaryOps_API.postman_collection.json](../../postman/canaryOps_API.postman_collection.json) (import & run in Postman) |
 | 14 | **Frontend Live API Integration** | Pending Browser | `.env` configured with `VITE_USE_MOCK_DATA=false`; verify all 7 pages in browser via `npm run dev` |
 | 15 | **Backend Unit Test Results** | Verified | `npm --prefix backend test` → `14/14` tests passing (`health`, `feedback`, `courses`, `teachers`, `settings`) |
 

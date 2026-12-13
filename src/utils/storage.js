@@ -1,8 +1,8 @@
 const STORAGE_KEYS = {
-  FEEDBACK: 'campusvoice_feedback_v1',
-  COURSES: 'campusvoice_courses_v1',
-  TEACHERS: 'campusvoice_teachers_v1',
-  SETTINGS: 'campusvoice_settings_v1',
+  FEEDBACK: 'canaryops_feedback_v1',
+  COURSES: 'canaryops_courses_v1',
+  TEACHERS: 'canaryops_teachers_v1',
+  SETTINGS: 'canaryops_settings_v1',
 };
 
 export function readStorage(key, fallback) {

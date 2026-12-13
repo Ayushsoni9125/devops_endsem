@@ -1,8 +1,8 @@
 {
-  "name": "campusvoice",
+  "name": "canaryops",
   "version": "1.0.0",
   "private": true,
-  "description": "CampusVoice — University Student Feedback Management Platform",
+  "description": "canaryOps — University Student Feedback Management Platform",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -1,5 +1,5 @@
 
-// CampusVoice Feedback CRUD Lambda (Canary10Percent5Minutes)
+// canaryOps Feedback CRUD Lambda (Canary10Percent5Minutes)
 import {
   getAll,
   getById,
@@ -184,4 +184,4 @@ export const handler = async (event) => {
     return response(500, { message: "Internal server error." });
   }
 };
-// CampusVoice canary deployment test - revision 3
+// canaryOps canary deployment test - revision 3

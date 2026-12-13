@@ -1,8 +1,8 @@
 {
   "info": {
-    "_postman_id": "c9a7b3d2-41e8-4f2b-9f1a-campusvoice-uc06",
-    "name": "CampusVoice API (UC06)",
-    "description": "Postman collection for CampusVoice Serverless REST API (Health, Feedback, Courses, Teachers, Settings).\n\nSetup:\n1. Import this collection into Postman.\n2. Verify the collection variable `baseUrl` is set to `https://fdx2id9mh4.execute-api.ap-south-1.amazonaws.com/api`.\n3. Run requests individually or via Collection Runner (POST requests automatically save created IDs into collection variables for subsequent GET/PATCH/DELETE requests).",
+    "_postman_id": "c9a7b3d2-41e8-4f2b-9f1a-canaryops-uc06",
+    "name": "canaryOps API (UC06)",
+    "description": "Postman collection for canaryOps Serverless REST API (Health, Feedback, Courses, Teachers, Settings).\n\nSetup:\n1. Import this collection into Postman.\n2. Verify the collection variable `baseUrl` is set to `https://fdx2id9mh4.execute-api.ap-south-1.amazonaws.com/api`.\n3. Run requests individually or via Collection Runner (POST requests automatically save created IDs into collection variables for subsequent GET/PATCH/DELETE requests).",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [

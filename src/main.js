@@ -65,7 +65,7 @@ async function loadAndRender() {
   } catch (err) {
     appRoot.innerHTML = `
       <div class="empty-state" style="margin-top:4rem;">
-        <h3>Unable to load CampusVoice</h3>
+        <h3>Unable to load canaryOps</h3>
         <p>${err.message}</p>
       </div>
     `;

@@ -25,7 +25,7 @@ phases:
 
   post_build:
     commands:
-      - echo "Deploying CampusVoice stack canaryops-dev..."
+      - echo "Deploying canaryOps stack canaryops-dev..."
       - |
         sam deploy \
           --template-file infrastructure/.aws-sam/build/template.yaml \

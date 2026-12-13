@@ -1,4 +1,4 @@
-# CampusVoice Architecture (UC06 — Serverless REST API with Canary Releases)
+# canaryOps Architecture (UC06 — Serverless REST API with Canary Releases)
 
 ## 1. Runtime Request & Monitoring Architecture
 

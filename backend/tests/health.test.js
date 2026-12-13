@@ -11,6 +11,6 @@ test("Health API should return 200 and valid response", async () => {
   const body = JSON.parse(response.body);
 
   assert.equal(body.status, "OK");
-  assert.equal(body.message, "CampusVoice API running");
+  assert.equal(body.message, "canaryOps API running");
   assert.ok(body.timestamp);
 });

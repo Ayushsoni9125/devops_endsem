@@ -1,5 +1,5 @@
 /**
- * Stable initial mock dataset for CampusVoice.
+ * Stable initial mock dataset for canaryOps.
  * Used in mock mode (VITE_USE_MOCK_DATA=true) and persisted in localStorage.
  */
 

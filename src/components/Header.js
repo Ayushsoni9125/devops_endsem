@@ -21,7 +21,7 @@ export function renderHeader({ pageTitle, breadcrumb, settings, alerts = [] }) {
         </button>
         <div class="topbar-title-group">
           <nav class="breadcrumbs" aria-label="Breadcrumb">
-            <span>CampusVoice</span>
+            <span>canaryOps</span>
             ${iconHtml('chevronRight', { size: 12 })}
             <span>${escapeHtml(breadcrumb || pageTitle)}</span>
           </nav>
