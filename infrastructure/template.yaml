@@ -65,6 +65,25 @@ Resources:
             Path: /api/health
             Method: GET
 
+
+  # ------------------------------------------------
+  # CORS PREFLIGHT HANDLER
+  # ------------------------------------------------
+
+  OptionsFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../backend/
+      Handler: src/handlers/options.handler
+      Events:
+        OptionsApi:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/{proxy+}
+            Method: OPTIONS
+
+
   # ------------------------------------------------
   # FEEDBACK CRUD LAMBDA
   # CANARY DEPLOYMENT ENABLED
