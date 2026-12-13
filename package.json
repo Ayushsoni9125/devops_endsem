@@ -1,0 +1,19 @@
+{
+  "name": "campusvoice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CampusVoice — University Student Feedback Management Platform",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "lucide": "^0.469.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}
