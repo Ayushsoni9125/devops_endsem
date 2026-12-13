@@ -76,11 +76,46 @@ Resources:
       CodeUri: ../backend/
       Handler: src/handlers/options.handler
       Events:
-        OptionsApi:
+        OptionsFeedback:
           Type: HttpApi
           Properties:
             ApiId: !Ref CampusVoiceApi
-            Path: /api/{proxy+}
+            Path: /api/feedback
+            Method: OPTIONS
+
+        OptionsFeedbackItem:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/feedback/{id}
+            Method: OPTIONS
+
+        OptionsCourses:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/courses
+            Method: OPTIONS
+
+        OptionsCoursesItem:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/courses/{id}
+            Method: OPTIONS
+
+        OptionsTeachers:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/teachers
+            Method: OPTIONS
+
+        OptionsTeachersItem:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CampusVoiceApi
+            Path: /api/teachers/{id}
             Method: OPTIONS
 
 
