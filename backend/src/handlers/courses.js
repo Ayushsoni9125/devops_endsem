@@ -52,3 +52,4 @@ export const handler = (event) => {
   const service = createCoursesService({ tableName: process.env.COURSES_TABLE });
   return buildCoursesHandler(service)(event);
 };
+//complete
